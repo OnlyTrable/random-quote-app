@@ -1,0 +1,57 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.quoteCard {
+  background-color: #f9f9f9;
+  border-left: 5px solid #007bff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  font-family: "Times New Roman", Times, serif;
+}
+
+.quoteText {
+  font-size: 1.5rem;
+  font-style: italic;
+  margin: 0 0 10px 0;
+}
+
+.quoteAuthor {
+  text-align: right;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.button {
+  padding: 12px 24px;
+  font-size: 1rem;
+  color: #fff;
+  background-color: #007bff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: #0056b3;
+}
+
+.loading,
+.error {
+  font-size: 1.2rem;
+  text-align: center;
+  color: #666;
+  padding: 20px;
+}
+
+.error {
+  color: #dc3545;
+}
